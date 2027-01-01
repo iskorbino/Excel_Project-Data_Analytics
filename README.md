@@ -3,7 +3,7 @@
 
 Data Guys! This project showcases practical Excel skills in data cleaning, analysis, and visualization.
 
-## 1. Data Jobs Salary Dashboard
+## 1. Salary Dashboard
 
 This interactive Excel dashboard was created to help job seekers explore salaries across different data-related roles. It allows users to investigate salary trends and compare compensation across various job characteristics, helping them make more informed career decisions.
 
@@ -11,7 +11,7 @@ This interactive Excel dashboard was created to help job seekers explore salarie
 
 ---
 
-## 2. Data Jobs Salary Analysis
+## 2. Salary Analysis
 
 As a former job seeker, I was always surprised by the lack of accessible data about the most in-demand and highest-paying skills in the data science job market.
 
